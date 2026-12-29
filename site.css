@@ -3,23 +3,23 @@
 body{margin:auto;padding:0 6vw;background:#001442;color:#fff8e6;font:16px/1.5 Inter,system-ui,sans-serif;max-width:1360px}
 header,footer,.brand,.hero{display:flex;align-items:center;justify-content:space-between}
 header,footer{padding:24px 0;border-bottom:1px solid #ffffff30}
-.brand{font-size:23px;font-weight:720;letter-spacing:-.05em;gap:10px}
+.brand{font-size:23px;font-weight:720;letter-spacing:-.03em;gap:10px}
 a{color:inherit;text-decoration:none}
 a:hover,span,em{color:#65f9c4}
 span{margin-left:5px}
 a:focus-visible{outline:3px solid #ffcd22;outline-offset:5px}
 .hero{padding:clamp(42px,5vw,85px) 0}
 h1,h2,h3,p{margin:0}
-h1{font-size:clamp(46px,7.65vw,108px);letter-spacing:-.065em;line-height:1;font-weight:740}
+h1{font-size:clamp(46px,7.65vw,108px);letter-spacing:-.038em;line-height:1;font-weight:740}
 em{font-style:normal}
 .art{width:37%;display:grid;place-items:center;position:relative;background:radial-gradient(#75f8e248 1px,transparent 1.6px) center/20px 20px}
 .art img{width:74%;height:auto;border-radius:50%}
-h2{font-size:clamp(24px,2.4vw,36px);letter-spacing:-.05em;margin-bottom:20px}
+h2{font-size:clamp(24px,2.4vw,36px);letter-spacing:-.03em;margin-bottom:20px}
 .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .projects a{display:flex;flex-direction:column;border:1px solid #ffffff29;background:#0a2151;border-radius:20px;padding:clamp(20px,2.35vw,36px)}
 .projects a:hover{border-color:#65f9c4;background:#102b5b}
 .projects img{height:60px;width:60px;object-fit:contain}
-h3{font-size:28px;letter-spacing:-.045em;margin:19px 0 6px}
+h3{font-size:28px;letter-spacing:-.028em;margin:19px 0 6px}
 p,footer{color:#c1cfe6}
 strong{font-size:15px;margin-top:auto;padding-top:24px;color:#65f9c4}
 footer{border:0;font-size:14px;padding:38px 0}
